@@ -1,3 +1,5 @@
 name=input("Enter your name: ")
 print("Welcome to Git and Github,",name)
 print("My first version control program")
+print("This is my second version")
+print("I am learning how to track changes using git")
